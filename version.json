@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.2.0",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.2.0/DirtTownModStudio-Setup-0.2.0.exe",
+  "notes": "Mod Studio 0.2.0: updated for Dirt Town 0.2.0 (build 8bc760ee0dcf). Adds the Track belt card and ride damping, labels for the new 0.2.0 item tables, and an extended dt_check.py table list. Adds the automatic update popup and silent installer.",
+  "mandatory": false
+}

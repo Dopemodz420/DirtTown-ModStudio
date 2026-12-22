@@ -1,7 +1,7 @@
 {
-  "version": "0.2.0",
-  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.2.0",
-  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.2.0/DirtTownModStudio-Setup-0.2.0.exe",
-  "notes": "Mod Studio 0.2.0: updated for Dirt Town 0.2.0 (build 8bc760ee0dcf). Adds the Track belt card and ride damping, labels for the new 0.2.0 item tables, and an extended dt_check.py table list. Adds the automatic update popup and silent installer.",
+  "version": "0.3.0",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.3.0",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.3.0/DirtTownModStudio-Setup-0.3.0.exe",
+  "notes": "All-in-one mod manager: a new All mods tab lists vehicles, maps, code mods, native plugins, config files and workshop items in one place, works beside your current loader, and can enable/disable, remove, import ZIPs and folders, edit mod configs, save and share setups, and save diagnostics. TOML tune and Model inspector are still here.",
   "mandatory": false
 }

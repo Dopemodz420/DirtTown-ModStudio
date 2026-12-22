@@ -1,7 +1,7 @@
 {
-  "version": "0.3.0",
-  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.3.0",
-  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.3.0/DirtTownModStudio-Setup-0.3.0.exe",
-  "notes": "All-in-one mod manager: a new All mods tab lists vehicles, maps, code mods, native plugins, config files and workshop items in one place, works beside your current loader, and can enable/disable, remove, import ZIPs and folders, edit mod configs, save and share setups, and save diagnostics. TOML tune and Model inspector are still here.",
+  "version": "0.4.0",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.4.0",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.4.0/DirtTownModStudio-Setup-0.4.0.exe",
+  "notes": "Modpacks: export a shareable ZIP with your mod on/off setup plus the mod files you pick (or a small list pack with links), then friends import it in Mod Studio to install the included mods, apply the setup and see any missing mods with their links. Mod config files can go in the pack too. Existing mods stay unless you tick replace, and backups are kept.",
   "mandatory": false
 }

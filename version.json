@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
-  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.0",
-  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.0/DirtTownModStudio-Setup-0.6.0.exe",
-  "notes": "Dirt Town Mod Studio v0.6.0. The Model inspector Front, Side and Top views pop out into their own window with one tab per view. Popped views now refresh when you switch mods or items. Includes all features from 0.5.0.",
+  "version": "0.6.1",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.1",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.1/DirtTownModStudio-Setup-0.6.1.exe",
+  "notes": "Dirt Town Mod Studio v0.6.1. New Mod Studio app icon in the window, taskbar and installer. Includes all features from 0.6.0.",
   "mandatory": false
 }

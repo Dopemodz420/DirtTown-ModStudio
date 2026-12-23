@@ -1,7 +1,7 @@
 {
-  "version": "0.4.0",
-  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.4.0",
-  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.4.0/DirtTownModStudio-Setup-0.4.0.exe",
-  "notes": "Modpacks: export a shareable ZIP with your mod on/off setup plus the mod files you pick (or a small list pack with links), then friends import it in Mod Studio to install the included mods, apply the setup and see any missing mods with their links. Mod config files can go in the pack too. Existing mods stay unless you tick replace, and backups are kept.",
+  "version": "0.6.0",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.0",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.0/DirtTownModStudio-Setup-0.6.0.exe",
+  "notes": "Dirt Town Mod Studio v0.6.0. The Model inspector Front, Side and Top views pop out into their own window with one tab per view. Popped views now refresh when you switch mods or items. Includes all features from 0.5.0.",
   "mandatory": false
 }

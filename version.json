@@ -1,7 +1,7 @@
 {
-  "version": "0.6.2",
-  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.2",
-  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.2/DirtTownModStudio-Setup-0.6.2.exe",
-  "notes": "Dirt Town Mod Studio v0.6.2. New Mod loader card in All mods: one-click install and update for Dirt Town Mod Loader (veilednet) and Dirt Town Universal Mod Loader (RaresKeY) from the authors' GitHub releases, with published SHA-256 check, backup of the old file and restore support. The Import modpack dialog shows a Mod loader row with an Install loader button. Includes all features from 0.6.1.",
+  "version": "0.6.3",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.3",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.3/DirtTownModStudio-Setup-0.6.3.exe",
+  "notes": "Dirt Town Mod Studio v0.6.3. Mod Studio now finds the Dirt Town profile folder and game folder on any PC by itself (profile under %APPDATA%/Dirt Town, game folder in the Steam libraries). The old dev paths no longer show on other players' PCs. A saved folder that is not on this PC falls back to the folder found here. Includes the Mod loader card and all features from 0.6.2.",
   "mandatory": false
 }

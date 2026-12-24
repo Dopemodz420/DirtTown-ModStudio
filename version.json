@@ -1,7 +1,7 @@
 {
-  "version": "0.6.3",
-  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.3",
-  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.3/DirtTownModStudio-Setup-0.6.3.exe",
-  "notes": "Dirt Town Mod Studio v0.6.3. Mod Studio now finds the Dirt Town profile folder and game folder on any PC by itself (profile under %APPDATA%/Dirt Town, game folder in the Steam libraries). The old dev paths no longer show on other players' PCs. A saved folder that is not on this PC falls back to the folder found here. Includes the Mod loader card and all features from 0.6.2.",
+  "version": "0.6.4",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.4",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.4/DirtTownModStudio-Setup-0.6.4.exe",
+  "notes": "Dirt Town Mod Studio v0.6.4. New Import from link button in All mods: paste a GitHub repo link, a GitHub release link or a direct pack ZIP link, and the pack downloads to a temp folder, then the normal Import modpack dialog opens (with the Mod loader row). Public links need no login. Includes all features from 0.6.3.",
   "mandatory": false
 }

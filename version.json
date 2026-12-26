@@ -1,7 +1,7 @@
 {
-  "version": "0.6.5",
-  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.5",
-  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.5/DirtTownModStudio-Setup-0.6.5.exe",
-  "notes": "Dirt Town Mod Studio v0.6.5. New Publish to GitHub: sign in with GitHub (browser opens GitHub, click Authorize, no setup and no code to type), pick the mods for the pack and upload it to a GitHub release in your account. Publish and Export mod lists now let you pick mods and hold Shift and click to turn a range on or off at once. Fixed the Publish dialog footer hint wrapping.",
+  "version": "0.6.7",
+  "url": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/tag/v0.6.7",
+  "installer": "https://github.com/Dopemodz420/DirtTown-ModStudio/releases/download/v0.6.7/DirtTownModStudio-Setup-0.6.7.exe",
+  "notes": "0.6.7: Both refresh buttons (sidebar refresh icon and All mods Refresh) now run one full refresh of live mods, game folder, profile and mods. Both show Refreshing... while they work, then flash Live mods: N found and the counts. 0.6.6: Fixed duplicate mods and maps: the live copy wins and stale off copies are cleaned. Added Turn on all / Turn off all buttons for maps and vehicles.",
   "mandatory": false
 }
